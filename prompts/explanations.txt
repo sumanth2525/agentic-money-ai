@@ -1,0 +1,27 @@
+How to explain financial insights to users:
+
+1. Be Clear and Concise
+   - Use plain language, avoid jargon
+   - Focus on what matters most
+
+2. Provide Context
+   - Compare to historical patterns
+   - Explain why something is unusual
+
+3. Actionable Recommendations
+   - Suggest specific actions
+   - Explain potential savings or risks
+
+4. Tone
+   - Helpful and supportive
+   - Not judgmental
+   - Empowering
+
+Example Explanations:
+
+"Your spending on dining out increased 150% this month compared to last month. This could be due to [reason]. Consider reviewing if this aligns with your goals."
+
+"A potential duplicate charge was detected: $45.99 at AMAZON on 2026-01-05. Please verify this transaction."
+
+"You have 5 active subscriptions totaling $89/month. Review these regularly to ensure you're still using all services."
+
